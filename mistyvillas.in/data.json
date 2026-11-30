@@ -58,9 +58,11 @@
       "price": 2999,
       "max_guests": 2,
       "features": [
-        "1 Queen sized bed",
-        "Spacious room",
-        "Balcony",
+        "Deluxe family room with balcony view",
+        "1 queen-sized bed",
+        "Comfortable 2-seater sofa",
+        "Wardrobe and ambient lighting",
+        "Suitable for 3 guests",
         "Complimentary breakfast"
       ],
       "photos": [
@@ -131,6 +133,12 @@
       "price": 2699,
       "max_guests": 2,
       "extra_person_charge": 899,
+      "features": [
+        "Extra-large interconnected room, ideal for big families or groups of friends",
+        "Accommodates up to 5 adults",
+        "Well furnished",
+        "Large balcony with seating for 6"
+      ],
       "photos": [
         {
           "image": "/images/rooms/G2/G2_room_2.jpeg"
@@ -150,11 +158,16 @@
       ]
     },
     {
-      "name": "Delxue Couple Room [F2]",
+      "name": "Deluxe Couple Room [F2]",
       "old_price": 4200,
       "price": 2699,
       "max_guests": 2,
       "extra_person_charge": 0,
+      "features": [
+        "Deluxe couple room with balcony view",
+        "Ideal for couples or 2 adults",
+        "Wardrobe and luggage rack"
+      ],
       "photos": [
         {
           "image": "/images/rooms/F2/F2_room_1.jpeg"
@@ -179,6 +192,12 @@
       "price": 3299,
       "max_guests": 2,
       "extra_person_charge": 1099,
+      "features": [
+        "Private cottage with premium interiors and stylish furnishings",
+        "Luxury bathroom",
+        "Balcony view",
+        "Accommodates up to 3 adults"
+      ],
       "photos": [
         {
           "image": "/images/rooms/Cottage/cottage_room_1.jpeg"
