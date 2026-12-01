@@ -67,25 +67,22 @@
       ],
       "photos": [
         {
-          "image": "images/rooms/deluxe_room_1.webp"
+          "image": "images/rooms/F3/F3_room_1.webp"
         },
         {
-          "image": "images/rooms/deluxe_room_2.webp"
+          "image": "images/rooms/F3/F3_room_2.webp"
         },
         {
-          "image": "images/rooms/deluxe_room_3.webp"
+          "image": "images/rooms/F3/F3_room_3.webp"
         },
         {
-          "image": "images/rooms/deluxe_room_5.webp"
+          "image": "images/rooms/F3/F3_room_4.webp"
         },
         {
-          "image": "images/rooms/deluxe_room_6.webp"
+          "image": "images/rooms/F3/F3_balcony_1.webp"
         },
         {
-          "image": "images/rooms/deluxe_room_11.webp"
-        },
-        {
-          "image": "images/rooms/deluxe_room_12.webp"
+          "image": "images/rooms/F3/F3_balcony_2.webp"
         }
       ]
     },
