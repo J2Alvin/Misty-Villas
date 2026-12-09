@@ -17,9 +17,9 @@
   },
   "rooms": [
     {
-      "name": "Premium Room [F1]",
-      "old_price": 5500,
-      "price": 3999,
+      "name": "Super Deluxe Room [F1]",
+      "old_price": 5499,
+      "price": 3399,
       "max_guests": 2,
       "features": [
         "Extra-spacious, well-furnished private room with attached bathroom",
@@ -54,7 +54,7 @@
     },
     {
       "name": "Deluxe Room [F3]",
-      "old_price": 4500,
+      "old_price": 4499,
       "price": 2999,
       "max_guests": 2,
       "features": [
@@ -88,8 +88,8 @@
     },
     {
       "name": "Interconnected Deluxe Rooms [G1]",
-      "old_price": 4000,
-      "price": 2599,
+      "old_price": 3999,
+      "price": 2799,
       "max_guests": 2,
       "features": [
         "1 King sized bed",
@@ -126,8 +126,8 @@
     },
     {
       "name": "Interconnected Deluxe Rooms [G2]",
-      "old_price": 4000,
-      "price": 2699,
+      "old_price": 3999,
+      "price": 2799,
       "max_guests": 2,
       "extra_person_charge": 899,
       "features": [
@@ -156,7 +156,7 @@
     },
     {
       "name": "Deluxe Couple Room [F2]",
-      "old_price": 4200,
+      "old_price": 4199,
       "price": 2699,
       "max_guests": 2,
       "extra_person_charge": 0,
@@ -185,8 +185,8 @@
     },
     {
       "name": "Cottage",
-      "old_price": 5500,
-      "price": 3299,
+      "old_price": 5499,
+      "price": 3899,
       "max_guests": 2,
       "extra_person_charge": 1099,
       "features": [
