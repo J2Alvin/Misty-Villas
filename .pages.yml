@@ -28,6 +28,8 @@ content:
           - { name: contact_person, label: Contact person, type: string }
           - { name: instagram_url, label: Instagram link, type: string }
           - { name: instagram_handle, label: Instagram handle, type: string }
+          - { name: agoda_url, label: "Agoda listing link (leave empty to hide the button)", type: string }
+          - { name: mmt_url, label: "MakeMyTrip listing link (leave empty to hide the button)", type: string }
           - { name: extra_person_charge, label: Extra person charge (Rs), type: number }
           - { name: about, label: "About text (shown on homepage; used by Google and AI tools)", type: text }
           - { name: address, label: Address line, type: string }

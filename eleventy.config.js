@@ -69,7 +69,7 @@ function buildHomeSchema(data, faq) {
         },
         geo: { "@type": "GeoCoordinates", latitude: 9.54191, longitude: 76.96074 },
         hasMap: "https://www.google.com/maps/search/?api=1&query=9.54191,76.96074",
-        sameAs: [site.instagram_url].filter(Boolean),
+        sameAs: [site.instagram_url, site.agoda_url, site.mmt_url].filter(Boolean),
         amenityFeature: (data.amenities || []).map((name) => ({
           "@type": "LocationFeatureSpecification",
           name,
